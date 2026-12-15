@@ -8,6 +8,7 @@ That’s how I designed [ParcelLine](https://github.com/wzdmn/parcelline-voice-a
 
 | Project | What you can try |
 | :--- | :--- |
+| **[Video Remake v5](https://github.com/wzdmn/video-remake-skill)** | Adapt a reference clip into another language. Keep the shot timing, replace the voices and export editable subtitles. [See how Wan3 gets the footage](https://github.com/wzdmn/video-remake-skill/blob/main/video-remake/references/wan3-reference.md). |
 | **[VRM Forge](https://github.com/wzdmn/vrm-forge)** | Turn a character illustration into a rigged VRM avatar. Follow the [Blender export pipeline](https://github.com/wzdmn/vrm-forge/blob/main/docs/VRM-PIPELINE.md) from mesh to expressions. |
 | **[ParcelLine](https://github.com/wzdmn/parcelline-voice-agent)** | Try a customs hold or a missing address in a simulated call. Runs locally with Python. |
 | **[QNX Deadline Lens](https://github.com/wzdmn/qnx-deadline-lens)** | Find a missed deadline in a synthetic trace and inspect the offline report in the [15-minute walkthrough](https://github.com/wzdmn/qnx-deadline-lens/blob/main/CODELAB.md). |
