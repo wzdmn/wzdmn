@@ -1,26 +1,31 @@
 ![wzdmn · AI tools, 3D characters and logistics](assets/route.png)
 
-I study air traffic control. One habit I’ve borrowed from the radio is the **readback**. Before acting on an instruction, repeat what you heard and check it’s right.
+# From air traffic control to practical AI tools
 
-That’s how I designed [ParcelLine](https://github.com/wzdmn/parcelline-voice-agent). If a caller asks to change a delivery, the agent reads back the change and waits for a yes. I also build tools for filmmakers and 3D artists.
+I study air traffic control and build tools for **logistics, simulation, and creative production**. A habit I borrow from the radio is the *readback*: repeat an instruction and confirm it before acting. In ParcelLine, that means reading back a delivery change and waiting for a yes.
 
-## Selected work
+[Video Remake Skill](https://github.com/wzdmn/video-remake-skill) · [RunwayLab Simulator](https://github.com/wzdmn/runwaylab-simulator) · [ParcelLine Demo](https://github.com/wzdmn/parcelline-voice-agent#try-it-in-30-seconds-no-twilio-account-no-installs)
 
-| Project | What you can try |
-| :--- | :--- |
-| **[Video Remake v5](https://github.com/wzdmn/video-remake-skill)** | Adapt a reference clip into another language. Keep the shot timing, replace the voices and export editable subtitles. [See how Wan3 gets the footage](https://github.com/wzdmn/video-remake-skill/blob/main/video-remake/references/wan3-reference.md). |
-| **[VRM Forge](https://github.com/wzdmn/vrm-forge)** | Turn a character illustration into a rigged VRM avatar. Follow the [Blender export pipeline](https://github.com/wzdmn/vrm-forge/blob/main/docs/VRM-PIPELINE.md) from mesh to expressions. |
-| **[ParcelLine](https://github.com/wzdmn/parcelline-voice-agent)** | Try a customs hold or a missing address in a simulated call. Runs locally with Python. |
-| **[QNX Deadline Lens](https://github.com/wzdmn/qnx-deadline-lens)** | Find a missed deadline in a synthetic trace and inspect the offline report in the [15-minute walkthrough](https://github.com/wzdmn/qnx-deadline-lens/blob/main/CODELAB.md). |
+## Featured projects
 
-## A 30-second demo
+### Video Remake · Agent skill
+Adapt a reference clip into another language and visual style. The workflow rewrites dialogue, generates new voices and visuals with models you choose, and delivers a clean MP4 with separate `.srt` subtitles and a script.
 
-A parcel is stuck in customs. Ask for a specialist and confirm the handoff. This runs locally with Python 3.10+ and sample data.
+[Start with a 15-second example](https://github.com/wzdmn/video-remake-skill#先试一段-15-秒的对白) · [See the skill](https://github.com/wzdmn/video-remake-skill/tree/main/video-remake)
 
-```sh
-git clone https://github.com/wzdmn/parcelline-voice-agent.git
-cd parcelline-voice-agent
-python3 server.py --simulate "PL2002" "escalate" "yes"
-```
+### RunwayLab · Browser simulator
+Watch arrival and departure queues change as you adjust traffic, separation, and runway capacity. Try the **Fog bank** and **Second runway** scenarios. Open `index.html` locally; no build or dependencies.
+
+[Run the simulator](https://github.com/wzdmn/runwaylab-simulator#run-it) · [See the model and its limits](https://github.com/wzdmn/runwaylab-simulator#the-model)
+
+### ParcelLine · Logistics voice prototype
+Try a customs hold or a missing address with synthetic parcels. The local demo walks through the conversation, asks for confirmation, and shows the handoff. It does not connect to live carrier systems.
+
+[Try the local demo](https://github.com/wzdmn/parcelline-voice-agent#try-it-in-30-seconds-no-twilio-account-no-installs) · [See the call flow](https://github.com/wzdmn/parcelline-voice-agent#how-a-call-works)
+
+## More work
+
+- **[VRM Forge](https://github.com/wzdmn/vrm-forge)** · From a character illustration to a rigged VRM avatar. [Blender export pipeline](https://github.com/wzdmn/vrm-forge/blob/main/docs/VRM-PIPELINE.md)
+- **[QNX Deadline Lens](https://github.com/wzdmn/qnx-deadline-lens)** · Inspect a missed deadline in a synthetic trace. [15-minute walkthrough](https://github.com/wzdmn/qnx-deadline-lens/blob/main/CODELAB.md)
 
 [Browse all repositories →](https://github.com/wzdmn?tab=repositories)
