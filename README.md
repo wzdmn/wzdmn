@@ -1,4 +1,4 @@
-![wzdmn · AI tools, 3D characters and logistics](assets/route.png)
+![WZDMN. From airspace to workflows. AI, logistics and simulation.](assets/project-index.svg)
 
 # From air traffic control to practical AI tools
 
@@ -8,17 +8,17 @@ I study air traffic control and build tools for **logistics, simulation, and cre
 
 ## Featured projects
 
-### Video Remake · Agent skill
+### 01 / Video Remake · Agent skill
 Adapt a reference clip into another language and visual style. The workflow rewrites dialogue, generates new voices and visuals with models you choose, and delivers a clean MP4 with separate `.srt` subtitles and a script.
 
 [Start with a 15-second example](https://github.com/wzdmn/video-remake-skill#先试一段-15-秒的对白) · [See the skill](https://github.com/wzdmn/video-remake-skill/tree/main/video-remake)
 
-### RunwayLab · Browser simulator
+### 02 / RunwayLab · Browser simulator
 Watch arrival and departure queues change as you adjust traffic, separation, and runway capacity. Try the **Fog bank** and **Second runway** scenarios. Open `index.html` locally; no build or dependencies.
 
 [Run the simulator](https://github.com/wzdmn/runwaylab-simulator#run-it) · [See the model and its limits](https://github.com/wzdmn/runwaylab-simulator#the-model)
 
-### ParcelLine · Logistics voice prototype
+### 03 / ParcelLine · Logistics voice prototype
 Try a customs hold or a missing address with synthetic parcels. The local demo walks through the conversation, asks for confirmation, and shows the handoff. It does not connect to live carrier systems.
 
 [Try the local demo](https://github.com/wzdmn/parcelline-voice-agent#try-it-in-30-seconds-no-twilio-account-no-installs) · [See the call flow](https://github.com/wzdmn/parcelline-voice-agent#how-a-call-works)
