@@ -1,5 +1,4 @@
-# Hi, I’m wzdmn
-
+![wzdmn · AI tools, 3D characters and logistics](assets/route.png)
 
 I study air traffic control. One habit I’ve borrowed from the radio is the **readback**. Before acting on an instruction, repeat what you heard and check it’s right.
 
